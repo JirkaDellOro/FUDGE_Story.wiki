@@ -7,6 +7,11 @@
 `npm install -g typescript`
 * VSCode-Extension "LiveServer"
 
+## Cloning
+
+* You need to clone the following files: tslint.json, tsconfig.json and the Template folder
+
+
 ## Compilation
 To compile data, open your local repository in VSCode and click through this steps:
 * Terminal -> Run Task -> tsc watch <YourVN>/tsconfig.json
