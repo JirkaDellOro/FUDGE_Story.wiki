@@ -5,7 +5,7 @@
 * Node.js
 * TypeScript
 `npm install -g typescript`
-* VSCode-Extension "LiveServer"
+* VSCode-Extension "LiveServer", "Bracket Pair Colorizer" (optional)
 
 ## Cloning
 
