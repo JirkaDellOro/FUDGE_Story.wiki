@@ -5,7 +5,7 @@
 * Git
 * Node.js
 * TypeScript
-`npm install -g typescript` Version call in the terminal: `npm typescript -v`
+`npm install -g typescript` // Version call in the terminal: `npm typescript -v`
 * VSCode-Extension "LiveServer", "GitLens", "Bracket Pair Colorizer" (optional)
 
 ## Cloning
