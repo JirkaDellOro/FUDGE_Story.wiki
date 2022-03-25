@@ -2,6 +2,7 @@
 
 ## Installation
 * Visual Studio Code
+* Git
 * Node.js
 * TypeScript
 `npm install -g typescript`
