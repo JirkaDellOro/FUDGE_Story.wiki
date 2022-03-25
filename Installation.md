@@ -10,7 +10,7 @@
 
 ## Cloning
 
-* You need to clone the following files: tslint.json, tsconfig.json, README.md and the Template folder
+* You need to clone the following files: tslint.json, README.md and the Template folder
 
 
 ## Compilation
